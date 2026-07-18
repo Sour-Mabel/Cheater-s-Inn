@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cbgs106u3n621"]
+
+[ext_resource type="Texture2D" uid="uid://b6veb4qs7ypp6" path="res://icon.svg" id="1_epypp"]
+[ext_resource type="Script" uid="uid://ctplxm8d5x6qv" path="res://scripts/cursorhb.gd" id="3_0hol4"]
+[ext_resource type="LabelSettings" uid="uid://cm5i6e02p07mi" path="res://scripts/stattext.tres" id="4_0hol4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_epypp"]
+
+[node name="Main" type="Node2D" unique_id=1913550491]
+
+[node name="cursor" type="Area2D" parent="." unique_id=1336745212]
+script = ExtResource("3_0hol4")
+
+[node name="cursorsprite" type="Sprite2D" parent="cursor" unique_id=1661287830]
+position = Vector2(199.99998, 116)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_epypp")
+script = ExtResource("3_0hol4")
+
+[node name="cursorcol" type="CollisionShape2D" parent="cursor" unique_id=1400776153]
+position = Vector2(200, 116)
+shape = SubResource("CircleShape2D_epypp")
+script = ExtResource("3_0hol4")
+
+[node name="Label" type="Label" parent="." unique_id=471318098]
+offset_right = 289.0
+offset_bottom = 51.0
+text = "xasdadadxaxa"
+label_settings = ExtResource("4_0hol4")
