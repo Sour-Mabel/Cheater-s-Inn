@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://be44iojrjoefc"
-path="res://.godot/imported/imp.png-8ca8c0599b3a751874301f9e4ccebb6e.ctex"
+uid="uid://7te3165bv7wq"
+path="res://.godot/imported/zombaby.png-1d1c26195739a6446a01bcd97179dac2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/imp.png"
-dest_files=["res://.godot/imported/imp.png-8ca8c0599b3a751874301f9e4ccebb6e.ctex"]
+source_file="res://sprites/cardsart/zombaby.png"
+dest_files=["res://.godot/imported/zombaby.png-1d1c26195739a6446a01bcd97179dac2.ctex"]
 
 [params]
 

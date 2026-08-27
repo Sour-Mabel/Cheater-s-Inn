@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bdfcp85aq4jlu"]
+
+[ext_resource type="Script" uid="uid://6gdcgppcjequ" path="res://scripts/oppgrids.gd" id="1_ag7lo"]
+[ext_resource type="Script" uid="uid://ca55ou6f4rfov" path="res://scripts/playershealth.gd" id="2_ino26"]
+[ext_resource type="Texture2D" uid="uid://uvmolew5tpg6" path="res://sprites/playerhealth.png" id="3_fwjim"]
+[ext_resource type="LabelSettings" uid="uid://cm5i6e02p07mi" path="res://scripts/stattext.tres" id="4_fwjim"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3ppb0"]
+
+[node name="Gameopp" type="Node2D" unique_id=1473913894]
+
+[node name="indigrid1" type="Area2D" parent="." unique_id=1210953510]
+position = Vector2(1200, 75)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid2" type="Area2D" parent="." unique_id=689372616]
+position = Vector2(1200, 265)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid3" type="Area2D" parent="." unique_id=1067593677]
+position = Vector2(1200, 455)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid4" type="Area2D" parent="." unique_id=1373851654]
+position = Vector2(1200, 645)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid5" type="Area2D" parent="." unique_id=1015212576]
+position = Vector2(1010, 75)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid6" type="Area2D" parent="." unique_id=1750758452]
+position = Vector2(1010, 265)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid7" type="Area2D" parent="." unique_id=300487423]
+position = Vector2(1010, 455)
+script = ExtResource("1_ag7lo")
+
+[node name="indigrid8" type="Area2D" parent="." unique_id=1404359607]
+position = Vector2(1010, 645)
+script = ExtResource("1_ag7lo")
+
+[node name="opphealth" type="Area2D" parent="." unique_id=1055906454]
+position = Vector2(1450, 380)
+script = ExtResource("2_ino26")
+
+[node name="healthsprite" type="Sprite2D" parent="opphealth" unique_id=877546262]
+texture = ExtResource("3_fwjim")
+
+[node name="healthcollision" type="CollisionShape2D" parent="opphealth" unique_id=1509753956]
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_3ppb0")
+
+[node name="oppnumber" type="Label" parent="opphealth" unique_id=619336390]
+offset_left = -14.0
+offset_top = -16.0
+offset_right = 26.0
+offset_bottom = 19.0
+text = "0"
+label_settings = ExtResource("4_fwjim")
+
+[node name="oppname" type="Label" parent="opphealth" unique_id=997366218]
+offset_left = -54.0
+offset_top = -86.0
+offset_right = -14.0
+offset_bottom = -63.0
+text = "Player 2"
+label_settings = ExtResource("4_fwjim")
+
+[connection signal="area_entered" from="indigrid1" to="indigrid1" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid1" to="indigrid1" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid2" to="indigrid2" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid2" to="indigrid2" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid3" to="indigrid3" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid3" to="indigrid3" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid4" to="indigrid4" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid4" to="indigrid4" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid5" to="indigrid5" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid5" to="indigrid5" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid6" to="indigrid6" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid6" to="indigrid6" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid7" to="indigrid7" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid7" to="indigrid7" method="_on_area_exited"]
+[connection signal="area_entered" from="indigrid8" to="indigrid8" method="_on_area_entered"]
+[connection signal="area_exited" from="indigrid8" to="indigrid8" method="_on_area_exited"]
+[connection signal="area_entered" from="opphealth" to="opphealth" method="_on_area_entered"]
+[connection signal="area_exited" from="opphealth" to="opphealth" method="_on_area_exited"]

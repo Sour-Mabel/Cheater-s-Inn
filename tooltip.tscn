@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://cy6g7qh8ivvts"]
+
+[ext_resource type="Texture2D" uid="uid://dpqakeeg33xf4" path="res://sprites/backgroundtooltip.png" id="1_gwequ"]
+[ext_resource type="Script" uid="uid://b8dfrg5a4m07a" path="res://scripts/tooltip.gd" id="1_pbnxh"]
+[ext_resource type="Texture2D" uid="uid://be44iojrjoefc" path="res://sprites/cardsart/imp.png" id="2_v8upi"]
+[ext_resource type="Texture2D" uid="uid://oji55iibt0uw" path="res://sprites/health.png" id="3_15ym5"]
+[ext_resource type="Texture2D" uid="uid://m253y3dahxgy" path="res://sprites/cost.png" id="4_pbnxh"]
+[ext_resource type="Texture2D" uid="uid://c1lkrnfs2h4q0" path="res://sprites/delay.png" id="5_prkdd"]
+[ext_resource type="LabelSettings" uid="uid://cm5i6e02p07mi" path="res://scripts/stattext.tres" id="5_punbt"]
+[ext_resource type="Texture2D" uid="uid://bi0au5u6shrwf" path="res://sprites/attack.png" id="6_punbt"]
+[ext_resource type="Texture2D" uid="uid://b6veb4qs7ypp6" path="res://icon.svg" id="7_15ym5"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_w3ke8"]
+font_size = 80
+
+[sub_resource type="LabelSettings" id="LabelSettings_prkdd"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_rcphe"]
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_sbva0"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_h8uxb"]
+font_size = 32
+
+[node name="Tooltip" type="Node2D" unique_id=3299543]
+script = ExtResource("1_pbnxh")
+
+[node name="background" type="Sprite2D" parent="." unique_id=114600764]
+modulate = Color(0.012920001, 0.012920001, 0.012920001, 0.70000005)
+z_index = 4
+position = Vector2(800, 450)
+scale = Vector2(1.001, 1)
+texture = ExtResource("1_gwequ")
+
+[node name="name" type="Label" parent="." unique_id=1758689051]
+z_index = 6
+offset_left = 660.0
+offset_top = 100.0
+offset_right = 1061.0
+offset_bottom = 210.0
+text = "NAME"
+label_settings = SubResource("LabelSettings_w3ke8")
+
+[node name="type" type="Label" parent="." unique_id=1592674631]
+z_index = 6
+offset_left = 696.0
+offset_top = 213.0
+offset_right = 824.0
+offset_bottom = 258.0
+text = "damned"
+label_settings = SubResource("LabelSettings_prkdd")
+
+[node name="ability" type="Label" parent="." unique_id=1041526405]
+z_index = 6
+offset_left = 667.0
+offset_top = 278.0
+offset_right = 1475.0
+offset_bottom = 775.0
+text = "ability ability ability ability ability ability ability ability "
+label_settings = SubResource("LabelSettings_rcphe")
+autowrap_mode = 2
+
+[node name="abilitymeaning" type="Label" parent="." unique_id=707195022]
+z_index = 5
+offset_left = 684.0
+offset_top = 595.0
+offset_right = 1113.0
+offset_bottom = 739.0
+text = "critical = auhdkuydgakds"
+label_settings = SubResource("LabelSettings_sbva0")
+autowrap_mode = 2
+
+[node name="flavourtext" type="Label" parent="." unique_id=1495649190]
+z_index = 6
+offset_left = 108.0
+offset_top = 729.0
+offset_right = 589.0
+offset_bottom = 872.0
+text = "lasbhdalbaskdhad"
+label_settings = SubResource("LabelSettings_h8uxb")
+autowrap_mode = 2
+
+[node name="spriteofthecard" type="Sprite2D" parent="." unique_id=1849714004]
+z_index = 6
+position = Vector2(356, 383)
+scale = Vector2(3, 3)
+texture = ExtResource("2_v8upi")
+
+[node name="health" type="Sprite2D" parent="spriteofthecard" unique_id=868530057]
+texture = ExtResource("3_15ym5")
+
+[node name="healthtext" type="Label" parent="spriteofthecard/health" unique_id=1939737214]
+offset_left = -8.0
+offset_top = 63.333336
+offset_right = 32.0
+offset_bottom = 98.333336
+text = "0"
+label_settings = ExtResource("5_punbt")
+
+[node name="cost" type="Sprite2D" parent="spriteofthecard" unique_id=1140300371]
+texture = ExtResource("4_pbnxh")
+
+[node name="costtext" type="Label" parent="spriteofthecard/cost" unique_id=1805149975]
+offset_left = -75.66667
+offset_top = -85.000015
+offset_right = -35.66667
+offset_bottom = -50.000015
+text = "0"
+label_settings = ExtResource("5_punbt")
+
+[node name="delay" type="Sprite2D" parent="spriteofthecard" unique_id=1533365336]
+texture = ExtResource("5_prkdd")
+
+[node name="delaytext" type="Label" parent="spriteofthecard/delay" unique_id=1591206097]
+offset_left = 50.0
+offset_top = 60.66666
+offset_right = 90.0
+offset_bottom = 95.66666
+text = "0"
+label_settings = ExtResource("5_punbt")
+
+[node name="attack" type="Sprite2D" parent="spriteofthecard" unique_id=490507581]
+texture = ExtResource("6_punbt")
+
+[node name="attacktext" type="Label" parent="spriteofthecard/attack" unique_id=220115131]
+offset_left = -63.333336
+offset_top = 61.66666
+offset_right = -23.333336
+offset_bottom = 96.66666
+text = "0"
+label_settings = ExtResource("5_punbt")
+
+[node name="closebutton" type="Button" parent="." unique_id=312447325]
+z_index = 6
+offset_left = 1438.0
+offset_top = 24.0
+offset_right = 1574.0
+offset_bottom = 160.0
+icon = ExtResource("7_15ym5")
+
+[connection signal="pressed" from="closebutton" to="." method="_on_closebutton_pressed"]

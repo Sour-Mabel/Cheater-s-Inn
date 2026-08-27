@@ -1,3 +1,20 @@
-0,imp,2,2,1,3,"damned, small",res://sprites/imp.png
-1,zombaby,2,1,3,3,"undead, small",res://sprites/zombaby.png
-2,goblin,1,1,1,1,"corrupted, small",res://sprites/goblin.png
+0,imp,2,2,1,3,"damned, small",res://sprites/cardsart/imp.png,critical 1
+1,zombaby,2,1,3,3,"undead, small",res://sprites/cardsart/zombaby.png,
+2,goblin,1,1,1,1,"corrupted, small",res://sprites/cardsart/goblin.png,
+3,turret,3,5,1,4,construct,res://sprites/cardsart/turret.png,combat end: gain -1 attack
+4,butcher,7,6,6,6,damned,res://sprites/cardsart/butcher.png,critical 4
+5,shroomy,3,3,5,5,enchanted,res://sprites/cardsart/shroomy.png,play: deal 3 damage to this minion
+6,pixy,3,2,3,6,enchanted,res://sprites/cardsart/pixy.png,play: heal 3 to target minion
+7,android,2,2,3,1,"construct, small",res://sprites/cardsart/android.png,combat end: gain +2 delay
+8,scott,4,4,2,4,damned,res://sprites/cardsart/scott.png,death: gain 3 gold
+9,skeleton,4,2,3,4,undead,res://sprites/cardsart/skeleton.png,death: draw a card
+10,drone,3,3,2,1,construct,res://sprites/cardsart/drone.png,combat end: gain -1 attack and +1 delay
+11,sprouty,3,3,3,7,enchanted,res://sprites/cardsart/sprouty.png,play on cheat turn: heal 5 to the player
+12,darkpriest,2,3,1,8,exiled,res://sprites/cardsart/darkpriest.png,death: heal 3 to the player - critical -3
+13,hydra,6,3,9,6,wyvern,res://sprites/cardsart/hydra.png,flying
+14,general,7,3,3,4,exiled,res://sprites/cardsart/general.png,"play: draw a card and deal 2 damage to target minion, double if card drawn is a spell"
+15,hellhound,4,3,3,3,damned,res://sprites/cardsart/hellhound.png,critical 2
+16,darkcher,4,1,2,2,exiled,res://sprites/cardsart/darkcher.png,play: deal 1 damage to target minion twice
+17,draw 2,3,-,-,-,spell,res://sprites/cardsart/draw2.png,draw 2 cards
+18,arrow,3,-,-,-,spell,res://sprites/cardsart/arrow.png,"deal 2 damage, draw a card"
+19,ballista,4,-,-,-,spell,res://sprites/cardsart/ballista.png,deal 5 damage

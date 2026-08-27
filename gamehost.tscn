@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://bi0pejmblmgb7"]
+
+[ext_resource type="Script" uid="uid://ctplxm8d5x6qv" path="res://scripts/cursorhb.gd" id="1_havra"]
+[ext_resource type="Texture2D" uid="uid://b6veb4qs7ypp6" path="res://icon.svg" id="2_6n087"]
+[ext_resource type="LabelSettings" uid="uid://cm5i6e02p07mi" path="res://scripts/stattext.tres" id="3_rvuvy"]
+[ext_resource type="Script" uid="uid://c4uwecoipiowj" path="res://scripts/uiingame.gd" id="4_gxrlb"]
+[ext_resource type="Script" uid="uid://cx1b453fhmbpi" path="res://scripts/cardmaker.gd" id="5_4odqj"]
+[ext_resource type="Texture2D" uid="uid://bsr8rl7u6i3o8" path="res://sprites/goldstored.png" id="5_7phrn"]
+[ext_resource type="Script" uid="uid://bain1y72nouj8" path="res://scripts/passbutton.gd" id="6_6n087"]
+[ext_resource type="Texture2D" uid="uid://c0bkkwsro1fq" path="res://sprites/gold.png" id="6_m16y5"]
+[ext_resource type="Texture2D" uid="uid://c252a42vpy6ad" path="res://sprites/delaycountefr.png" id="7_d04vn"]
+[ext_resource type="Script" uid="uid://ca55ou6f4rfov" path="res://scripts/playershealth.gd" id="7_gxrlb"]
+[ext_resource type="Texture2D" uid="uid://uvmolew5tpg6" path="res://sprites/playerhealth.png" id="7_rvuvy"]
+[ext_resource type="Texture2D" uid="uid://ykwcoswc5voa" path="res://sprites/economy.png" id="8_h4our"]
+[ext_resource type="Script" uid="uid://dejff5colxiyn" path="res://scripts/indigrid.gd" id="13_d04vn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7phrn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxrlb"]
+
+[node name="Gamehost" type="Node2D" unique_id=30328022]
+
+[node name="cursor" type="Area2D" parent="." unique_id=1992944734]
+script = ExtResource("1_havra")
+
+[node name="cursorsprite" type="Sprite2D" parent="cursor" unique_id=354763536]
+position = Vector2(-0.59999084, -0.59999084)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_6n087")
+
+[node name="cursorcol" type="CollisionShape2D" parent="cursor" unique_id=451387244]
+shape = SubResource("CircleShape2D_7phrn")
+
+[node name="ui" type="Node2D" parent="." unique_id=216628011]
+position = Vector2(70, 812)
+script = ExtResource("4_gxrlb")
+
+[node name="storedgold" type="Sprite2D" parent="ui" unique_id=332583554]
+position = Vector2(72, 2)
+texture = ExtResource("5_7phrn")
+
+[node name="gold" type="Sprite2D" parent="ui" unique_id=1671149085]
+texture = ExtResource("6_m16y5")
+
+[node name="delaycounter" type="Sprite2D" parent="ui" unique_id=596581093]
+position = Vector2(1381, -717)
+texture = ExtResource("7_d04vn")
+
+[node name="eco" type="Sprite2D" parent="ui" unique_id=757904609]
+position = Vector2(-1, -86)
+texture = ExtResource("8_h4our")
+
+[node name="ecotext" type="Label" parent="ui" unique_id=580049553]
+offset_left = -8.0
+offset_top = -103.0
+offset_right = 34.0
+offset_bottom = -68.0
+text = "0"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="storedgoldtext" type="Label" parent="ui" unique_id=212792441]
+offset_left = 65.0
+offset_top = -11.0
+offset_right = 195.0
+offset_bottom = 24.0
+text = "0"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="delaycountertext" type="Label" parent="ui" unique_id=1611709613]
+offset_left = 1374.0
+offset_top = -736.0
+offset_right = 1434.0
+offset_bottom = -690.0
+text = "0"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="goldtext" type="Label" parent="ui" unique_id=26348692]
+offset_left = -6.0
+offset_top = -15.0
+offset_right = 34.0
+offset_bottom = 20.0
+text = "0"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="cardandgridmaker" type="Node2D" parent="." unique_id=1719112771]
+script = ExtResource("5_4odqj")
+
+[node name="passbutton" type="Button" parent="." unique_id=2075633186]
+offset_left = 1233.0
+offset_top = 810.0
+offset_right = 1375.0
+offset_bottom = 886.0
+pivot_offset = Vector2(-606, -532)
+text = "pass"
+script = ExtResource("6_6n087")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="passbutton" unique_id=2029458141]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 23.0
+offset_right = 311.0
+offset_bottom = 60.0
+text = "saaddsad"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="playerhealth" type="Area2D" parent="." unique_id=661124107]
+position = Vector2(100, 380)
+script = ExtResource("7_gxrlb")
+
+[node name="healthsprite" type="Sprite2D" parent="playerhealth" unique_id=1107192267]
+texture = ExtResource("7_rvuvy")
+
+[node name="healthcollision" type="CollisionShape2D" parent="playerhealth" unique_id=1270695958]
+scale = Vector2(3.075, 3.075)
+shape = SubResource("RectangleShape2D_gxrlb")
+
+[node name="playernumber" type="Label" parent="playerhealth" unique_id=325964396]
+offset_left = -16.0
+offset_top = -17.0
+offset_right = 24.0
+offset_bottom = 18.0
+text = "0"
+label_settings = ExtResource("3_rvuvy")
+metadata/_edit_use_anchors_ = true
+
+[node name="playername" type="Label" parent="playerhealth" unique_id=650622515]
+offset_left = -45.0
+offset_top = -91.0
+offset_right = 45.0
+offset_bottom = -56.0
+text = "player1"
+label_settings = ExtResource("3_rvuvy")
+
+[node name="gridforplayer" type="Node2D" parent="." unique_id=1997850597]
+
+[node name="f indigrid1" type="Area2D" parent="gridforplayer" unique_id=1603474671]
+position = Vector2(390, 75)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid2" type="Area2D" parent="gridforplayer" unique_id=619938454]
+position = Vector2(390, 265)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid3" type="Area2D" parent="gridforplayer" unique_id=299261184]
+position = Vector2(390, 455)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid4" type="Area2D" parent="gridforplayer" unique_id=265678599]
+position = Vector2(390, 645)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid5" type="Area2D" parent="gridforplayer" unique_id=91673571]
+position = Vector2(580, 75)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid6" type="Area2D" parent="gridforplayer" unique_id=613955680]
+position = Vector2(580, 265)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid7" type="Area2D" parent="gridforplayer" unique_id=479922025]
+position = Vector2(580, 455)
+script = ExtResource("13_d04vn")
+
+[node name="f indigrid8" type="Area2D" parent="gridforplayer" unique_id=898100781]
+position = Vector2(580, 645)
+script = ExtResource("13_d04vn")
+
+[connection signal="pressed" from="passbutton" to="passbutton" method="_on_pressed"]
+[connection signal="area_entered" from="playerhealth" to="playerhealth" method="_on_area_entered"]
+[connection signal="area_exited" from="playerhealth" to="playerhealth" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid1" to="gridforplayer/f indigrid1" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid1" to="gridforplayer/f indigrid1" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid2" to="gridforplayer/f indigrid2" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid2" to="gridforplayer/f indigrid2" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid3" to="gridforplayer/f indigrid3" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid3" to="gridforplayer/f indigrid3" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid4" to="gridforplayer/f indigrid4" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid4" to="gridforplayer/f indigrid4" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid5" to="gridforplayer/f indigrid5" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid5" to="gridforplayer/f indigrid5" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid6" to="gridforplayer/f indigrid6" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid6" to="gridforplayer/f indigrid6" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid7" to="gridforplayer/f indigrid7" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid7" to="gridforplayer/f indigrid7" method="_on_area_exited"]
+[connection signal="area_entered" from="gridforplayer/f indigrid8" to="gridforplayer/f indigrid8" method="_on_area_entered"]
+[connection signal="area_exited" from="gridforplayer/f indigrid8" to="gridforplayer/f indigrid8" method="_on_area_exited"]

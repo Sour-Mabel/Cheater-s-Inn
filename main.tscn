@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://rvviqd7togo6"]
+
+[ext_resource type="Script" uid="uid://wyp1mhauuxan" path="res://scripts/multiplayer.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bi0pejmblmgb7" path="res://gamehost.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bdfcp85aq4jlu" path="res://gameopp.tscn" id="3_h2yge"]
+[ext_resource type="LabelSettings" uid="uid://cm5i6e02p07mi" path="res://scripts/stattext.tres" id="4_1bvp3"]
+
+[node name="Main" type="Node2D" unique_id=1913550491]
+script = ExtResource("1_ig7tw")
+hostscene = ExtResource("2_0xm2m")
+oppscene = ExtResource("3_h2yge")
+
+[node name="hostbutton" type="Button" parent="." unique_id=657593287]
+offset_left = 972.0
+offset_top = 160.0
+offset_right = 1292.0
+offset_bottom = 290.0
+text = "host"
+
+[node name="oppbutton" type="Button" parent="." unique_id=422878128]
+offset_left = 333.0
+offset_top = 189.0
+offset_right = 632.0
+offset_bottom = 336.0
+text = "join"
+
+[node name="connectionlabel" type="Label" parent="." unique_id=253246613]
+offset_left = 777.0
+offset_top = 22.0
+offset_right = 861.0
+offset_bottom = 57.0
+text = "dsadsa"
+label_settings = ExtResource("4_1bvp3")
+
+[node name="enterdecklist" type="LineEdit" parent="." unique_id=1291288417]
+offset_left = 1471.0
+offset_top = 15.0
+offset_right = 1569.0
+offset_bottom = 49.0
+
+[connection signal="pressed" from="hostbutton" to="." method="_on_hostbutton_pressed"]
+[connection signal="pressed" from="oppbutton" to="." method="_on_oppbutton_pressed"]

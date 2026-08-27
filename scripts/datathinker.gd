@@ -1,6 +1,27 @@
 extends Node2D
 
-var statsnstuff: Array = []
+signal combatended
+signal tooltipopen
+signal choicetargettingopp
+signal choicetargetting
+signal spellbeingplayed
+
+static var statsnstuff: Array = []
+
+func spellbeingplayedfunc() -> void:
+	spellbeingplayed.emit()
+	
+func choicetargettingfunc() -> void:
+	choicetargetting.emit()
+
+func choicetargettingoppfunc() -> void:
+	choicetargettingopp.emit()
+
+func tooltip() -> void:
+	tooltipopen.emit()
+
+func endcombat() -> void:
+	combatended.emit()
 
 func _ready() -> void:
 	loaddata("res://CI_database - Sheet1.csv")

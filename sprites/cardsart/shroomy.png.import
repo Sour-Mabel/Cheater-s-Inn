@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7te3165bv7wq"
-path="res://.godot/imported/zombaby.png-02b8b46863876be4c592f3d5576fb7b9.ctex"
+uid="uid://d01g654ifklnx"
+path="res://.godot/imported/shroomy.png-77b436fe7a831d7bd122b47f9f68f973.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/zombaby.png"
-dest_files=["res://.godot/imported/zombaby.png-02b8b46863876be4c592f3d5576fb7b9.ctex"]
+source_file="res://sprites/cardsart/shroomy.png"
+dest_files=["res://.godot/imported/shroomy.png-77b436fe7a831d7bd122b47f9f68f973.ctex"]
 
 [params]
 
